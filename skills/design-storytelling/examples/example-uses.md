@@ -45,3 +45,25 @@ The same story should change with the audience while preserving facts:
 - **Portfolio interview:** emphasize the designer's reframing, influence, tradeoff judgment, collaboration, and what remains unproven.
 
 These emphases are starting hypotheses. Ask what the actual audience owns and cares about rather than relying on job-title stereotypes.
+
+## Worked example: leadership decision memo (fictional)
+
+### Messy input
+
+> Three people struggled to find the right permission in a prototype. We moved the controls into a new settings panel, but have not tested it. The engineering team could build either the new panel or a smaller change to labels this sprint. I want to show leadership that the redesign is worth doing.
+
+### Decision-ready memo
+
+**Decision:** Test the proposed panel against a label-only change before committing engineering time to the full settings redesign.
+
+**Why now:** Three prototype participants could not locate the relevant permission. The sample is small, so it establishes a potential usability issue rather than how frequently it affects all users.
+
+**Options:** Clarify labels within the existing UI (smaller implementation; may not fix structural confusion), or test a dedicated panel (potentially clearer organization; more implementation and migration cost).
+
+**Evidence needed:** Compare successful task completion, time to locate the permission, and error recovery with both prototypes. Ask engineering to assess implementation and migration effort before selecting a path.
+
+**Next step:** Product and design agree on the test plan; engineering estimates both options. No adoption, revenue or production impact is claimed.
+
+### Why it works
+
+The story changes from “we should build my redesign” to “we have a concrete problem, alternatives and a decision that requires more evidence.” It protects the audience from mistaking design conviction for validated business value.

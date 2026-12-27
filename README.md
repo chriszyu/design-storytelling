@@ -1,6 +1,6 @@
 # Design Storytelling
 
-An open-source Agent Skill by [Chris Yu](https://www.chriszyu.com/) that helps designers turn complex work into clear, decision-ready stories for cross-functional audiences.
+An open-source AI agent skill by [Chris Yu](https://www.chriszyu.com/) for structuring, critiquing and rehearsing UX case studies, product design presentations and decision-ready narratives for cross-functional audiences.
 
 It is for designers who can do good work but struggle to explain why it matters to people with different goals, responsibilities, vocabulary, incentives, and constraints.
 
@@ -99,7 +99,7 @@ This case study feels like a timeline of activities. Help me find the actual dec
 Rehearse this presentation with me and challenge the weak parts of the argument.
 ```
 
-See [the example uses](skills/design-storytelling/examples/example-uses.md) for a complete worked example.
+See [the example uses](skills/design-storytelling/examples/example-uses.md) for worked fictional examples of a portfolio story, a leadership decision memo and audience adaptation.
 
 ## What's included
 
